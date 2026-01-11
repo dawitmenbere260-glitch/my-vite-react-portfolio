@@ -1,13 +1,8 @@
-import React from 'react'
-import { Code, Coffee, Heart, Users } from 'lucide-react'
+import React from "react";
+import { Code, Coffee, Heart, Users } from "lucide-react";
 
 const About = () => {
-  const stats = [
-    { icon: Code, label: 'Projects Completed', value: '50+' },
-    { icon: Coffee, label: 'Cups of Coffee', value: '1000+' },
-    { icon: Heart, label: 'Happy Clients', value: '25+' },
-    { icon: Users, label: 'Team Projects', value: '15+' },
-  ]
+  const stats = [];
 
   return (
     <section id="about" className="section-padding bg-gray-800">
@@ -17,28 +12,28 @@ const About = () => {
             About Me
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            I'm a passionate developer who loves turning ideas into reality through code
+            I'm a passionate developer who loves turning ideas into reality
+            through code
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="animate-slide-up">
-            <h3 className="text-2xl font-bold text-white mb-6">
-              My Journey
-            </h3>
+            <h3 className="text-2xl font-bold text-white mb-6">My Journey</h3>
             <p className="text-gray-300 mb-6 leading-relaxed">
-              With over 5 years of experience in web development, I've had the privilege 
-              of working with startups and established companies to bring their digital 
-              visions to life. My journey began with a curiosity about how websites work, 
-              and it has evolved into a passion for creating seamless user experiences.
+              I am a beginner in software and web development with a strong
+              interest in learning how technology solves real-world problems. My
+              journey started as a student, where I became curious about how
+              websites and applications are built. At the beginning, I had
+              little experience in programming, but I started learning step by
+              step. I have learned basic concepts of HTML, CSS, JavaScript, PHP,
+              and React, and I am becoming familiar with tools like VS Code and
+              GitHub. I have worked on small projects and academic assignments
+              that helped me understand how code works in practice.
             </p>
-            <p className="text-gray-300 mb-6 leading-relaxed">
-              I specialize in React, Node.js, and modern web technologies. When I'm not 
-              coding, you can find me exploring new technologies, contributing to open-source 
-              projects, or sharing knowledge with the developer community.
-            </p>
+
             <div className="flex flex-wrap gap-3">
-              {['JavaScript', 'React', 'Node.js', 'TypeScript', 'Python'].map((tech) => (
+              {["JavaScript", "HTML", "Node.js", "CSS", "PHP"].map((tech) => (
                 <span
                   key={tech}
                   className="bg-blue-600 text-blue-100 px-3 py-1 rounded-full text-sm font-medium"
@@ -59,16 +54,14 @@ const About = () => {
                 <div className="text-2xl font-bold text-white mb-2">
                   {stat.value}
                 </div>
-                <div className="text-gray-300 text-sm">
-                  {stat.label}
-                </div>
+                <div className="text-gray-300 text-sm">{stat.label}</div>
               </div>
             ))}
           </div>
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default About
+export default About;

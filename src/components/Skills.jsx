@@ -5,31 +5,27 @@ const Skills = () => {
     {
       title: 'Frontend',
       skills: [
-        { name: 'React', level: 95 },
+        
         { name: 'JavaScript', level: 90 },
-        { name: 'TypeScript', level: 85 },
-        { name: 'Tailwind CSS', level: 90 },
-        { name: 'Next.js', level: 80 },
+        { name: 'HTML', level: 85 },
+        { name: ' CSS', level: 90 },
+        
       ]
     },
     {
       title: 'Backend',
       skills: [
-        { name: 'Node.js', level: 85 },
-        { name: 'Express.js', level: 80 },
-        { name: 'Python', level: 75 },
-        { name: 'PostgreSQL', level: 70 },
-        { name: 'MongoDB', level: 75 },
+        { name: 'PHP', level: 85 },
+        { name: 'MYSQL', level: 80 },
+        { name: 'React', level: 55 },
       ]
     },
     {
       title: 'Tools & Others',
       skills: [
-        { name: 'Git', level: 90 },
-        { name: 'Docker', level: 70 },
-        { name: 'AWS', level: 65 },
-        { name: 'Figma', level: 80 },
-        { name: 'Jest', level: 75 },
+        { name: 'Gitbash', level: 50 },
+        { name: 'vs code', level: 90 },
+        { name: 'photoshop', level: 65 },
       ]
     }
   ]

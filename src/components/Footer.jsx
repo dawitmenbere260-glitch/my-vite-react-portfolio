@@ -17,7 +17,7 @@ const Footer = () => {
     },
     {
       icon: Mail,
-      href: 'mailto:john@example.com',
+      href: 'mailto:dawitmenbere260@gmail.com',
       label: 'Email'
     }
   ]
@@ -36,7 +36,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Brand Section */}
           <div>
-            <h3 className="text-2xl font-bold mb-4">John Doe</h3>
+            <h3 className="text-2xl font-bold mb-4">Dawit Menbere</h3>
             <p className="text-gray-400 mb-6 leading-relaxed">
               Full Stack Developer passionate about creating amazing web experiences 
               with modern technologies and clean, efficient code.
@@ -78,9 +78,9 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4">Get In Touch</h4>
             <div className="space-y-3 text-gray-400">
-              <p>San Francisco, CA</p>
-              <p>john@example.com</p>
-              <p>+1 (555) 123-4567</p>
+              <p>Baalee Roobee, Ethiopia</p>
+              <p>dawitmenbere260@gmail.com</p>
+              <p>+251 961 692 079</p>
             </div>
           </div>
         </div>
@@ -88,7 +88,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm">
-              © {currentYear} John Doe. All rights reserved.
+              © {currentYear} Dawit menbere. All rights reserved.
             </p>
             <p className="text-gray-400 text-sm flex items-center mt-4 md:mt-0">
               Made with <Heart size={16} className="mx-1 text-red-500" /> using React & Tailwind CSS

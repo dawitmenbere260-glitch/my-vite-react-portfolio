@@ -1,5 +1,6 @@
 import React from 'react'
 import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react'
+import dev from '../Assets/dev.jpg'
 
 const Hero = () => {
   return (
@@ -22,19 +23,18 @@ const Hero = () => {
         <div className="animate-fade-in">
           <div className="mb-8">
             <img
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face"
+              src={dev}
               alt="Profile"
               className="w-32 h-32 rounded-full mx-auto mb-6 shadow-2xl border-4 border-blue-400"
             />
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-            Hi, I'm <span className="text-blue-400">John Doe</span>
+            Hi, I'm <span className="text-blue-400">Dawit Menbere</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
-            Full Stack Developer passionate about creating amazing web experiences
-            with modern technologies and clean, efficient code.
+            Beginner Web Developer learning to create modern, responsive, and user-friendly websites.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
@@ -64,7 +64,7 @@ const Hero = () => {
               <Linkedin size={24} />
             </a>
             <a
-              href="mailto:john@example.com"
+              href="mailto:dawitmenbere@gmail.com"
               className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
             >
               <Mail size={24} />
